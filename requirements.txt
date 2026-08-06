@@ -1,0 +1,10 @@
+# Data Analyst Agent - Requirements (Python 3.10 to 3.14)
+# Pinned to versions with prebuilt wheels for Windows + Python 3.14
+# (Also compatible with Python 3.10, 3.11, 3.12, 3.13)
+
+streamlit==1.61.1
+pandas==2.3.3
+duckdb==1.5.5
+openai==2.53.0
+agno==2.8.7
+python-dotenv==1.2.2
